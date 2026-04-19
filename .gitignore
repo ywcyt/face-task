@@ -1,0 +1,29 @@
+# Face image datasets and temp folders
+1temp/
+face/
+face origin/
+face_final/
+face_labeled/
+face_labeled_uniform/
+origin/
+
+# Common photo file formats
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tif
+*.tiff
+*.webp
+*.heic
+*.heif
+
+# Packed photo archive
+face_final.7z
+
+# Generated model artifact
+trainedFaceNet.mat
+
+# MATLAB editor temporary files
+*.asv
