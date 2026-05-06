@@ -1,6 +1,6 @@
 % 读取人脸数据库中的每一张图片进行灰度化和尺寸统一
-inputFolder = 'D:\bot\face task\face_labeled\'; %替换为实际路径
-outputFolder = 'D:\bot\face task\face_final'; % 替换为保存路径
+inputFolder = 'D:\bot\face task\1temp\'; %替换为实际路径
+outputFolder = 'D:\bot\face task\wenti'; % 替换为保存路径
 if ~exist(inputFolder, 'dir')
 	error('输入文件夹不存在: %s', inputFolder);
 end
