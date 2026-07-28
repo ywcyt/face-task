@@ -1,0 +1,28 @@
+# Large files and duplicates - exclude everything except code/docs
+# Exclude all subdirectories by default, manually include what's needed
+face task - 副本/
+face task v5 - 副本/
+face task v8 - 副本/
+face task v8 - 副本 (2)/
+
+# Large data - exclude
+*/datasets/
+*/models/
+*/checkpoints/
+*/outputs/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
